@@ -10,7 +10,27 @@ I'm looking for a **junior full stack role** in Spain or elsewhere in Europe. Se
 ## Experience
 
 **SocialPulse** · Full Stack Developer Intern · 2026, six months<br>
-Front-end and back-end development in a team working in sprints, with automated testing, continuous integration and code delivered through pull requests.
+*Internship*
+
+- Contributed to both front-end and back-end development.
+- Worked in a team organised in sprints.
+- Supported code quality with automated testing and continuous integration.
+- Delivered code through pull requests.
+
+**KeepEyeOnBall** · Full Stack Developer · October 2023 to January 2024<br>
+*Professional experience*
+
+- Developed the back end with PHP and Python.
+- Processed and managed rental data in real time.
+- Integrated front end and back end so application components could exchange data.
+
+**Igrowker** · Frontend Developer · February to March 2026<br>
+*Training project in a team: [Archer1](https://github.com/IgrowkerTraining/i006-archer1-fullstack)*
+
+- One of the two main contributors to the front end, in React and TypeScript.
+- Built the registration flow for two user roles, the observation screens and the monthly summary screens.
+- Created reusable components and adapted layouts to tablets.
+- Shared a codebase with other contributors, using Git branches and merges.
 
 ## Selected work
 
