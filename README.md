@@ -17,8 +17,8 @@ I'm looking for a **junior full stack role** in Spain or elsewhere in Europe. Se
 - Supported code quality with automated testing and continuous integration.
 - Delivered code through pull requests.
 
-**KeepEyeOnBall** · Full Stack Developer · October 2023 to January 2024<br>
-*Professional experience*
+**KeepEyeOnBall** · Full Stack Developer Intern · October 2023 to January 2024<br>
+*Internship, part of my Higher Vocational Diploma*
 
 - Developed the back end with PHP and Python.
 - Processed and managed rental data in real time.
