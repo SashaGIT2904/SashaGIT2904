@@ -33,10 +33,13 @@ Create, edit and delete contacts stored in a REST API, with validation and reada
 
 | Area | Tools |
 | :-- | :-- |
-| **Front end** | `JavaScript` `TypeScript` `React` `HTML` `CSS` |
-| **Back end** | `Python` `Flask` `REST APIs` `JWT` |
-| **Data** | `SQL` `SQLAlchemy` `Alembic` |
-| **Quality** | `Pytest` `Vitest` `React Testing Library` `GitHub Actions` |
+| **Frontend** | `JavaScript` `TypeScript` `React` `HTML5` `CSS3` |
+| **Backend** | `Python` `FastAPI` `Flask` `PHP` |
+| **Databases** | `PostgreSQL` `SQL` `SQLAlchemy` `Alembic` |
+| **APIs & Authentication** | `REST APIs` `JWT` `API integrations` |
+| **DevOps & Tools** | `Docker` `Git` `GitHub` `GitHub Actions` `CI` |
+| **Testing** | `Pytest` `Vitest` `React Testing Library` |
+| **Methodologies** | `Agile` `Sprints` `Pull Requests` |
 
 ## Beyond code
 
