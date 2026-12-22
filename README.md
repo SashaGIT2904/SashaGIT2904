@@ -5,7 +5,7 @@
 
 I build web products end to end: React and TypeScript on the front, Python on the back, and automated tests around both.
 
-I'm looking for a **junior full stack role** in Spain or elsewhere in Europe. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/sasha-otero-montero/).
+I'm looking for a **junior full stack role** in Spain or elsewhere in Europe. See my work at **[sashaotero.vercel.app](https://sashaotero.vercel.app)**. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/sasha-otero-montero/).
 
 ## Experience
 
